@@ -1,0 +1,394 @@
+fileFormatVersion: 2
+guid: f522c9357d69345648ab6ab3b59d07b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1114604362905898398
+    second: ChatShow
+  - first:
+      213: 2019325265983479599
+    second: Chips
+  - first:
+      213: 2379715282451999941
+    second: Edit_pen_3
+  - first:
+      213: 7549443946991983288
+    second: GrayButtonBg
+  - first:
+      213: 4941177374397066619
+    second: GreenButtonBg
+  - first:
+      213: 3929469460259139521
+    second: GreenSliderHandle
+  - first:
+      213: 703204505526114580
+    second: PlusIcon
+  - first:
+      213: 1611405642109192633
+    second: PlusMinusBack
+  - first:
+      213: 3845569390187594730
+    second: PlusMinusLinePrecise
+  - first:
+      213: 70062646689273923
+    second: RedButtonBg
+  - first:
+      213: 7917525063671223632
+    second: YellowButtonBg
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: -1
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 450
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChatShow
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1620
+        width: 119
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d4b1c33ced77f00800000000000000
+      internalID: 1114604362905898398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chips
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1741
+        width: 142
+        height: 143
+      alignment: 9
+      pivot: {x: 0.50352114, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f9aec61a5160c10800000000000000
+      internalID: 2019325265983479599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Edit_pen_3
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1865
+        width: 191
+        height: 182
+      alignment: 9
+      pivot: {x: 0.486911, y: 0.510989}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccae1de072760120800000000000000
+      internalID: 2379715282451999941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrayButtonBg
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1608
+        width: 656
+        height: 439
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5011389}
+      border: {x: 65, y: 88, z: 98, w: 65}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba1e28654305c860800000000000000
+      internalID: 7549443946991983288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenButtonBg
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1167
+        width: 656
+        height: 439
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5011389}
+      border: {x: 65, y: 88, z: 98, w: 65}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d622d74a6929440800000000000000
+      internalID: 4941177374397066619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenSliderHandle
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1886
+        width: 163
+        height: 161
+      alignment: 9
+      pivot: {x: 0.4969325, y: 0.47826087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfed76a7a7488630800000000000000
+      internalID: 3929469460259139521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlusIcon
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1624
+        width: 84
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4199654a5c842c900800000000000000
+      internalID: 703204505526114580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlusMinusBack
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1702
+        width: 178
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b98af6d4ecdc5610800000000000000
+      internalID: 1611405642109192633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlusMinusLinePrecise
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 218
+        width: 479
+        height: 65
+      alignment: 9
+      pivot: {x: 0.50104386, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae34f355cf43e5530800000000000000
+      internalID: 3845569390187594730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedButtonBg
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 726
+        width: 656
+        height: 439
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5011389}
+      border: {x: 65, y: 88, z: 98, w: 65}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34810ff1b99e8f000800000000000000
+      internalID: 70062646689273923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowButtonBg
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 285
+        width: 656
+        height: 439
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5011389}
+      border: {x: 65, y: 88, z: 98, w: 65}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0551068b813b0ed60800000000000000
+      internalID: 7917525063671223632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

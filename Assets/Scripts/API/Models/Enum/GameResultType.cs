@@ -1,0 +1,33 @@
+﻿using System;
+public enum GameResultType
+{
+   
+    PLAYER_CARD,
+    COMMUNITY_CARD,
+    SECOND_COMMUNITY_CARD,
+    WINNER,
+    JACKPOT_WINNER,
+    POT_VALUE,
+    TOTAL_POT_VALUE,//koristi se u RaisePanelu2 kada hocemo da raise za 3/4 put itd. Za sve ostalo koristimo gornji tip
+    ROUND_POT_VALUE,
+    PLAYER_DATA,
+    JOINED_PLAYER_DATA,
+    LEFT_PLAYER_DATA,
+    NO_FUNDS_PLAYER_DATA,
+    GAME_STATE,
+    GAME_STATE_TIME_LEFT,
+    GAME_STATE_START_TIME,
+    GAME_CHANNEL,
+    CHAT_CHANNEL,
+    SIGNAL_FOR_CARDS,
+    SIGNAL_FOR_DISCARD,
+    ACTIVE_PLAYER_TIME_LEFT,
+    TOTAL_PLAYER_MOVE_TIME,
+    ACTIVE_PLAYER_ACTIONS,
+    GAME_STATE_COUNTER,
+    LEFT_PLAYER_UUID,
+    MIN_RAISE_VALUE,
+    MY_ACTION_STATE,
+    GAME_CHAT_JSON
+
+}

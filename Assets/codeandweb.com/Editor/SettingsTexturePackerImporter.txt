@@ -1,0 +1,27 @@
+version: 2
+importPivots: 1
+tpsheetFileNames:
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.tpsheet
+- Assets/Packed/Chairs_and_girl.tpsheet
+- Assets/Packed/chat_buttons.tpsheet
+- Assets/Packed/game_big_icons.tpsheet
+- Assets/Packed/jackpot.tpsheet
+- Assets/Packed/splash_and_lobby_bg.tpsheet
+- Assets/Packed/toolbar_and_icons.tpsheet
+textureFileNames:
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.png
+- Assets/Packed/Chairs_and_girl.png
+- Assets/Packed/chat_buttons.png
+- Assets/Packed/game_big_icons.png
+- Assets/Packed/jackpot.png
+- Assets/Packed/splash_and_lobby_bg.png
+- Assets/Packed/toolbar_and_icons.png
+normalmapFileNames:
+- Assets/codeandweb.com/Example/SpriteSheet/sprites_n.png
+- 
+- 
+- 
+- 
+- 
+- 
+enableDebugOutput: 0

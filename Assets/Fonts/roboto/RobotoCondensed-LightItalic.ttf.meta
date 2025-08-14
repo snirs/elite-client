@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: e80c0782792cc415d9295663822ffbb4
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Roboto Condensed
+  fontNames:
+  - Roboto Condensed
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 43c63280d8bf44afe80a6a4b6ae479e3, type: 3}
+  - {fileID: 12800000, guid: 2d30ab87ff6374518b2f7eb0999f2253, type: 3}
+  - {fileID: 12800000, guid: 250ce86b8a22a417aa26648595c23d09, type: 3}
+  - {fileID: 12800000, guid: 8fae0efc405e4431dabc02d49b44ac2b, type: 3}
+  - {fileID: 12800000, guid: 4824302d84b604568b67f224dc013c5c, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

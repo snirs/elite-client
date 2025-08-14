@@ -1,0 +1,9 @@
+﻿
+
+public enum MyCardsOrigin
+{
+    SIGNAL,
+    REENTER_GAME,
+    MTCONTROLLER_SIGNAL,
+    MTCONTROLLER_REENTER
+}

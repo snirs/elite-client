@@ -1,0 +1,1 @@
+minimalnu visinu oblacica kontrolise Sprite Editor Settings (Kada radis Slice)

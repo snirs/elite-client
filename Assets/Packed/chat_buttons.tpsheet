@@ -1,0 +1,19 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# https://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:3699ebcf0090e175825ce23d0456f1f6:4c46ba99bdef2ec9f5d3ae7d2fe86e16:1611ba1ec2f5f3a997096a3a78bfd797$
+#
+:format=40300
+:texture=chat_buttons.png
+:size=1024x1024
+:pivotpoints=enabled
+:borders=disabled
+:alphahandling=ClearTransparentPixels
+
+ChatGreenOutlineLeft;1;826;512;197; 0.5;0.5; 0;0;0;0; 4;512;0;0;0;0;197;512;197; 2;1;2;3;0;1;3
+ChatGreenOutlineRight;1;627;512;197; 0.5;0.5; 0;0;0;0; 4;512;0;0;0;0;197;512;197; 2;1;2;3;0;1;3
+ChatGreenSolidLeft;1;428;512;197; 0.5;0.5; 0;0;0;0; 4;512;0;0;0;0;197;512;197; 2;1;2;3;0;1;3
+ChatGreenSolidRight;1;229;512;197; 0.5;0.5; 0;0;0;0; 4;512;0;0;0;0;197;512;197; 2;1;2;3;0;1;3
